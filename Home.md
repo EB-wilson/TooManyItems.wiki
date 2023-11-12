@@ -1,1 +1,1 @@
-Welcome to the TooManyItems wiki!
+本Wiki主要面向mod开发者，以向开发者解释自定义配方及分析自定义制造过程的方法及案例。

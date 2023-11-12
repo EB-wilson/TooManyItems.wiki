@@ -1,0 +1,1 @@
+TooManyItems物品管理器为mod开发者提供了比较完善的API进行配方注册和分析等操作，该指南将从JSON接口、Java TMI API和使用js调用TMI API三个方面向您说明第三发mod如何注册配方和适配器。

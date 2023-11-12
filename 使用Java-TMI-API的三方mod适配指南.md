@@ -16,7 +16,23 @@ TMI物品管理器为其他mod提供了完善的配方和解释API，您可以�
 
 ### 案例说明
 
-下面将用一个案例来解释各类型的用途与自定义方法
+下面将用一个案例来解释各类型的用途与自定义方法，在开始之前，需要先添加依赖项，以gradle为例：
+
+```gradle
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+	repositories {
+	mavenCentral()
+	maven { url 'https://jitpack.io' }
+    }
+}
+
+dependencies {
+  //...
+  implementation 'com.github.EB-wilson:TooManyItems:$Tag'
+}
+```
+添加依赖后，进入下一步
 
 #### 基础声明
 

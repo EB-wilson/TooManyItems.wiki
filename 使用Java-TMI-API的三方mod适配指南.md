@@ -1,10 +1,4 @@
-TooManyItems物品管理器为mod开发者提供了比较完善的API进行配方注册和分析等操作，该指南将从JSON接口、Java TMI API和使用js调用TMI API三个方面向您说明第三发mod如何注册配方和适配器。
-
-## JSON TMI API
-
-> 该节向您解释使用json描述配方信息及数据的方式。如果您计划使用JAVA/JS API进行交互开发，请跳至下一节
-
-> JSON API暂未完成，请静待后续版本
+TooManyItems物品管理器为mod开发者提供了比较完善的API进行配方注册和分析等操作，该指南将向您介绍TMI API的结构与一般用法。
 
 ## Java TMI API
 

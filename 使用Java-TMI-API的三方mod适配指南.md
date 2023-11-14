@@ -65,7 +65,7 @@ public class SampleRecipeEntry extends RecipeEntry{
 ```
 
 之后，当您在安装了TMI的情况下启动游戏，即可在日志中看到`recipe test`被打印，若您没有安装TMI，则这段程序不会被调用。  
-这也是被动加载的目的，您可以安全的在这个入口的程序分支中安全的使用来自TooManyItems的类与程序接口，当用户没有安装TMI时，这个分支并不会被调用，也就不会因此抛出`ClassNotFoundException`
+这也是被动加载的目的，您可以在这个入口的程序分支中安全的使用来自TooManyItems的类与程序接口，当用户没有安装TMI时，这个分支并不会被调用，也就不会因此抛出`ClassNotFoundException`
 
 ---
 

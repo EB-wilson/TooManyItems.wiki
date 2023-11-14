@@ -10,7 +10,7 @@ TMI物品管理器为其他mod提供了完善的配方和解释API，您可以�
 
 由于Mindustry本身没有规范生产过程，在本mod内部将各种加工过程抽象为了一个个`Recipe`对象，这些对象会包含一个`RecipeType`，该类型会决定该配方在视图中的显示和渲染方式。而分析方块并获得配方对象的工作将由`RecipeParser`来完成，具体来说，这个过程内的绝大多数部分都是可自定义的，各结构之间的关系如下：
 
-![code structure](assets/git/code_structure.png)
+![code structure](https://EB-wilson/TooManyItems/assets/git/code_structure.png)
 
 而上述关系中所指示的类型即在您自定义实现时，首先需要关注的几个类。
 

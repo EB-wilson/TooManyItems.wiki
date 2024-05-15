@@ -5,7 +5,7 @@
 <details>
 <summary>简体中文</summary>
   
-1. 用户手册
+### 1. 用户手册
    1. [快速指南](https://github.com/EB-wilson/TooManyItems/wiki/1.1.%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97)
       - [界面入口](https://github.com/EB-wilson/TooManyItems/wiki/1.1.%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97#%E7%95%8C%E9%9D%A2%E5%85%A5%E5%8F%A3)
       - [操作细节](https://github.com/EB-wilson/TooManyItems/wiki/1.1.%E5%BF%AB%E9%80%9F%E6%8C%87%E5%8D%97#%E6%93%8D%E4%BD%9C%E7%BB%86%E8%8A%82)
@@ -13,7 +13,7 @@
    
    2. [蓝图设计器](https://github.com/EB-wilson/TooManyItems/wiki/1.2.%E8%93%9D%E5%9B%BE%E8%AE%BE%E8%AE%A1%E5%99%A8)
 
-2. 开发者文档
+### 2. 开发者文档
    1. [TMI程序结构](https://github.com/EB-wilson/TooManyItems/wiki/2.1.TMI%E7%A8%8B%E5%BA%8F%E7%BB%93%E6%9E%84)
       - [RecipeItem](https://github.com/EB-wilson/TooManyItems/wiki/2.1.TMI%E7%A8%8B%E5%BA%8F%E7%BB%93%E6%9E%84#recipeitem)
       - [RecipeItemManager](https://github.com/EB-wilson/TooManyItems/wiki/2.1.TMI%E7%A8%8B%E5%BA%8F%E7%BB%93%E6%9E%84#recipeitemmanager)
